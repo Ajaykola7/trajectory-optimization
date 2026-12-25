@@ -1,0 +1,37 @@
+{
+ "Open loop": {
+  "nominal": true,
+  "success": 0.0,
+  "seconds_per_trial": 0.05086620648701986
+ },
+ "Time-varying LQR": {
+  "nominal": true,
+  "success": 0.6,
+  "seconds_per_trial": 0.05008060137430827
+ },
+ "Tracking MPC (re-plan every step)": {
+  "nominal": true,
+  "success": 0.9,
+  "seconds_per_trial": 1.1762271086374918
+ },
+ "Time-varying LQR, plan at 80% of the motor": {
+  "nominal": true,
+  "success": 0.9666666666666667,
+  "seconds_per_trial": 0.0490551233291626
+ },
+ "Tracking MPC, plan at 80% of the motor": {
+  "nominal": true,
+  "success": 1.0,
+  "seconds_per_trial": 1.1137695948282877
+ },
+ "Tracking MPC, 2 s window": {
+  "nominal": true,
+  "success": 0.9333333333333333,
+  "seconds_per_trial": 2.1175859928131104
+ },
+ "Tracking MPC, 2 s window, first rollout blind": {
+  "nominal": true,
+  "success": 0.0,
+  "seconds_per_trial": 2.2388754924138388
+ }
+}
