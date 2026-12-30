@@ -83,7 +83,7 @@ def main():
     bars.legend(loc="upper left")
     figure.tight_layout()
     (ROOT / "docs").mkdir(exist_ok=True)
-    figure.savefig(ROOT / "docs/overview.png", dpi=120, bbox_inches="tight")
+    figure.savefig(ROOT / "docs/overview.png", dpi=120, bbox_inches="tight", metadata={"Software": None})
     print("wrote docs/overview.png")
 
 
